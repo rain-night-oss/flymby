@@ -1,0 +1,255 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "ability_desc",
+      "value": "description"
+    },
+    {
+      "name": "ability_label",
+      "value": "Flymby"
+    },
+    {
+      "name": "grid_title_label",
+      "value": "title"
+    },
+    {
+      "name": "adaptive_layout",
+      "value": "adaptive layout"
+    },
+    {
+      "name": "system_cap",
+      "value": "system capabilities"
+    },
+    {
+      "name": "responsive_layout",
+      "value": "responsive layout"
+    },
+    {
+      "name": "location_cap_invalid",
+      "value": "This device does not have the system capability of location service"
+    },
+    {
+      "name": "location_cap_valid",
+      "value": "This device has the system capability of location service"
+    },
+    {
+      "name": "welcome_use",
+      "value": "welcome use Flymby"
+    },
+    {
+      "name": "http_error_message",
+      "value": "请求失败，请重试！"
+    },
+    {
+      "name": "no_media_sever_selected",
+      "value": "没有选择影音服务器"
+    },
+    {
+      "name": "no_media_sever",
+      "value": "没有影音服务器"
+    },
+    {
+      "name": "collection",
+      "value": "收藏"
+    },
+    {
+      "name": "no_collection",
+      "value": "没有收藏"
+    },
+    {
+      "name": "goto_select",
+      "value": "去选择"
+    },
+    {
+      "name": "goto_add",
+      "value": "去添加"
+    },
+    {
+      "name": "media_server_name",
+      "value": "服务器名称"
+    },
+    {
+      "name": "media_server",
+      "value": "影音服务"
+    },
+    {
+      "name": "add_server",
+      "value": "添加服务器"
+    },
+    {
+      "name": "modify_server",
+      "value": "修改服务器"
+    },
+    {
+      "name": "can_empty",
+      "value": "非必填"
+    },
+    {
+      "name": "not_can_empty",
+      "value": "必填"
+    },
+    {
+      "name": "server_addr",
+      "value": "服务器地址"
+    },
+    {
+      "name": "port",
+      "value": "端口号"
+    },
+    {
+      "name": "port8096",
+      "value": "8096"
+    },
+    {
+      "name": "placeholder_server_name",
+      "value": "服务器名称，用于区分不同的服务器"
+    },
+    {
+      "name": "username",
+      "value": "用户名"
+    },
+    {
+      "name": "password",
+      "value": "密码"
+    },
+    {
+      "name": "password_can_emby",
+      "value": "密码,可以为空"
+    },
+    {
+      "name": "use_https",
+      "value": "使用https"
+    },
+    {
+      "name": "whole_addr",
+      "value": "完整地址"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    },
+    {
+      "name": "saved",
+      "value": "已保存"
+    },
+    {
+      "name": "emby",
+      "value": "Emby"
+    },
+    {
+      "name": "audioBookShelf",
+      "value": "AudioBookShelf"
+    },
+    {
+      "name": "loading",
+      "value": "加载中……"
+    },
+    {
+      "name": "my_media_sort",
+      "value": "我的媒体"
+    },
+    {
+      "name": "continue_play",
+      "value": "继续观看"
+    },
+    {
+      "name": "create_time",
+      "value": "创建时间"
+    },
+    {
+      "name": "now",
+      "value": "现在"
+    },
+    {
+      "name": "start_play",
+      "value": "开始播放"
+    },
+    {
+      "name": "continue_play2",
+      "value": "继续播放"
+    },
+    {
+      "name": "director",
+      "value": "导演"
+    },
+    {
+      "name": "actor",
+      "value": "演员"
+    },
+    {
+      "name": "episode_detail",
+      "value": "剧情介绍"
+    },
+    {
+      "name": "media_info",
+      "value": "媒体信息"
+    },
+    {
+      "name": "series",
+      "value": "剧集"
+    },
+    {
+      "name": "movie",
+      "value": "电影"
+    },
+    {
+      "name": "episode",
+      "value": "集"
+    },
+    {
+      "name": "description",
+      "value": "Flymby是一款开发在鸿蒙NEXT上的Emby第三方播放器。"
+    },
+    {
+      "name": "info_protect",
+      "value": "个人信息保护指引"
+    },
+    {
+      "name": "agree",
+      "value": "同意"
+    },
+    {
+      "name": "disagree",
+      "value": "拒绝"
+    },
+    {
+      "name": "favorite_movie",
+      "value": "喜欢的电影"
+    },
+    {
+      "name": "favorite_series",
+      "value": "喜欢的电视剧"
+    },
+    {
+      "name": "favorite_episode",
+      "value": "喜欢的单集"
+    },
+    {
+      "name": "search",
+      "value": "搜索"
+    },
+    {
+      "name": "play_setting",
+      "value": "播放设置"
+    },
+    {
+      "name": "play",
+      "value": "播放"
+    },
+    {
+      "name": "display",
+      "value": "显示"
+    },    {
+      "name": "chapter",
+      "value": "章节"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "app": {
+    "signingConfigs": [
+      //      {
+      //        "name": "default",
+      //        "type": "HarmonyOS",
+      //        "material": {
+      //          "certpath": "/Users/shijianting/DevecostudioProjects/flymby/hmKey/release.cer",
+      //          "storePassword": "0000001ADDD1E15500A0657533EFCC5E64C7AF97ABF92C97F19043CAC76E67B65820A671EFE0DF76B978",
+      //          "keyAlias": "shijianting",
+      //          "keyPassword": "0000001A720C54D9B3F9BD9B3FD1B0D4EBECC40599551E086245A4BE47DD32534A368DF2A0E446663062",
+      //          "profile": "/Users/shijianting/DevecostudioProjects/flymby/hmKey/releaseRelease.p7b",
+      //          "signAlg": "SHA256withECDSA",
+      //          "storeFile": "/Users/shijianting/DevecostudioProjects/flymby/hmKey/yaii.p12"
+      //        }
+      //      }
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/shijianting/.ohos/config/default_flymby_75uD-sSQaaCiLA7iyjG_aD5_H0h4cX6CszSKG9ht1D8=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B33EDFFE2BED9ACFEE732918BBABA0C5A8D942237A92E05A48A970BDEFFC317C23431D9266F56FB",
+          "profile": "/Users/shijianting/.ohos/config/default_flymby_75uD-sSQaaCiLA7iyjG_aD5_H0h4cX6CszSKG9ht1D8=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/shijianting/.ohos/config/default_flymby_75uD-sSQaaCiLA7iyjG_aD5_H0h4cX6CszSKG9ht1D8=.p12",
+          "storePassword": "0000001BBADCA165F364301CC40F6FC4D81BDD585D2FFEF7FF4B9BD33A039FAE021954923FFE7B262CC5A9"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.4(16)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "main",
+      "srcPath": "./main",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "common",
+      "srcPath": "./common",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "smartxplayer",
+      "srcPath": "./smartxplayer",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

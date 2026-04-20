@@ -1,0 +1,27 @@
+{
+	"app": {
+		"bundleName": "com.yaii.flymby",
+		"debug": false,
+		"versionCode": 10009,
+		"versionName": "1.0.9",
+		"minAPIVersion": 50000012,
+		"targetAPIVersion": 50004016,
+		"apiReleaseType": "Release",
+		"compileSdkVersion": "5.0.4.150",
+		"compileSdkType": "HarmonyOS",
+		"appEnvironments": [],
+		"bundleType": "app",
+		"buildMode": "release"
+	},
+	"module": {
+		"name": "common",
+		"type": "har",
+		"deviceTypes": [
+			"phone",
+			"tablet",
+			"2in1"
+		],
+		"packageName": "@ohos/common",
+		"installationFree": false
+	}
+}
